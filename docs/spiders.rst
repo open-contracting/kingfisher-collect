@@ -156,26 +156,6 @@ Australia
 
    scrapy crawl australia
 
-Austria
-~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.austria_digiwhist.AustriaDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl austria_digiwhist
-
-Belgium
-~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.belgium_digiwhist.BelgiumDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl belgium_digiwhist
-
 Brazil
 ~~~~~~
 
@@ -202,13 +182,6 @@ Bulgaria
 .. code-block:: bash
 
    scrapy crawl bulgaria
-
-.. autoclass:: kingfisher_scrapy.spiders.bulgaria_digiwhist.BulgariaDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl bulgaria_digiwhist
 
 Canada
 ~~~~~~
@@ -288,43 +261,6 @@ Croatia
 
    scrapy crawl croatia
 
-.. autoclass:: kingfisher_scrapy.spiders.croatia_digiwhist.CroatiaDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl croatia_digiwhist
-
-Cyprus
-~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.cyprus_digiwhist.CyprusDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl cyprus_digiwhist
-
-Czech Republic
-~~~~~~~~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.czech_republic_digiwhist.CzechRepublicDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl czech_republic_digiwhist
-
-Denmark
-~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.denmark_digiwhist.DenmarkDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl denmark_digiwhist
-
 Dominican Republic
 ~~~~~~~~~~~~~~~~~~
 
@@ -352,43 +288,6 @@ Ecuador
 
    scrapy crawl ecuador_sercop_bulk
 
-Estonia
-~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.estonia_digiwhist.EstoniaDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl estonia_digiwhist
-
-Europe
-~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.europe_eu_digiwhist.EuropeEUDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl europe_eu_digiwhist
-
-.. autoclass:: kingfisher_scrapy.spiders.europe_ted_digiwhist.EuropeTEDDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl europe_ted_digiwhist
-
-Finland
-~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.finland_digiwhist.FinlandDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl finland_digiwhist
-
 France
 ~~~~~~
 
@@ -399,22 +298,8 @@ France
 
    scrapy crawl france
 
-.. autoclass:: kingfisher_scrapy.spiders.france_digiwhist.FranceDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl france_digiwhist
-
 Georgia
 ~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.georgia_digiwhist.GeorgiaDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl georgia_digiwhist
 
 .. autoclass:: kingfisher_scrapy.spiders.georgia_opendata.GeorgiaOpendata
    :no-members:
@@ -447,13 +332,6 @@ Germany
 
    scrapy crawl germany
 
-.. autoclass:: kingfisher_scrapy.spiders.germany_digiwhist.GermanyDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl germany_digiwhist
-
 Ghana
 ~~~~~
 
@@ -474,13 +352,6 @@ Greece
 
    scrapy crawl greece_diavgis
 
-.. autoclass:: kingfisher_scrapy.spiders.greece_digiwhist.GreeceDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl greece_digiwhist
-
 Guatemala
 ~~~~~~~~~
 
@@ -493,13 +364,6 @@ Guatemala
 
 Honduras
 ~~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.honduras_iaip.HondurasIAIP
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl honduras_iaip
 
 .. autoclass:: kingfisher_scrapy.spiders.honduras_oncae.HondurasONCAE
    :no-members:
@@ -543,26 +407,6 @@ Honduras
 
    scrapy crawl honduras_sefin_bulk
 
-Hungary
-~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.hungary_digiwhist.HungaryDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl hungary_digiwhist
-
-Iceland
-~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.iceland_digiwhist.IcelandDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl iceland_digiwhist
-
 India
 ~~~~~
 
@@ -590,16 +434,6 @@ Indonesia
 
    scrapy crawl indonesia_opentender
 
-Ireland
-~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.ireland_digiwhist.IrelandDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl ireland_digiwhist
-
 Italy
 ~~~~~
 
@@ -609,13 +443,6 @@ Italy
 .. code-block:: bash
 
    scrapy crawl italy_anac
-
-.. autoclass:: kingfisher_scrapy.spiders.italy_digiwhist.ItalyDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl italy_digiwhist
 
 Kenya
 ~~~~~
@@ -637,16 +464,6 @@ Kosovo
 
    scrapy crawl kosovo
 
-Latvia
-~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.latvia_digiwhist.LatviaDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl latvia_digiwhist
-
 Liberia
 ~~~~~~~
 
@@ -663,26 +480,6 @@ Liberia
 .. code-block:: bash
 
    scrapy crawl liberia_releases
-
-Lithuania
-~~~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.lithuania_digiwhist.LithuaniaDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl lithuania_digiwhist
-
-Luxembourg
-~~~~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.luxembourg_digiwhist.LuxembourgDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl luxembourg_digiwhist
 
 Malawi
 ~~~~~~
@@ -710,13 +507,6 @@ Malta
 .. code-block:: bash
 
    scrapy crawl malta
-
-.. autoclass:: kingfisher_scrapy.spiders.malta_digiwhist.MaltaDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl malta_digiwhist
 
 Mexico
 ~~~~~~
@@ -863,13 +653,6 @@ Netherlands
 
    scrapy crawl netherlands
 
-.. autoclass:: kingfisher_scrapy.spiders.netherlands_digiwhist.NetherlandsDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl netherlands_digiwhist
-
 Nigeria
 ~~~~~~~
 
@@ -907,26 +690,6 @@ Nigeria
 .. code-block:: bash
 
    scrapy crawl nigeria_taraba_state
-
-North Macedonia
-~~~~~~~~~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.north_macedonia_digiwhist.NorthMacedoniaDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl north_macedonia_digiwhist
-
-Norway
-~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.norway_digiwhist.NorwayDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl norway_digiwhist
 
 Paraguay
 ~~~~~~~~
@@ -983,35 +746,8 @@ Peru
 
    scrapy crawl peru_oece_bulk
 
-Poland
-~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.poland_digiwhist.PolandDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl poland_digiwhist
-
-Portugal
-~~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.portugal_digiwhist.PortugalDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl portugal_digiwhist
-
 Romania
 ~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.romania_digiwhist.RomaniaDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl romania_digiwhist
 
 .. autoclass:: kingfisher_scrapy.spiders.romania_ministry_of_justice.RomaniaMinistryOfJustice
    :no-members:
@@ -1037,36 +773,6 @@ Rwanda
 
    scrapy crawl rwanda_bulk
 
-Serbia
-~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.serbia_digiwhist.SerbiaDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl serbia_digiwhist
-
-Slovakia
-~~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.slovakia_digiwhist.SlovakiaDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl slovakia_digiwhist
-
-Slovenia
-~~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.slovenia_digiwhist.SloveniaDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl slovenia_digiwhist
-
 South Africa
 ~~~~~~~~~~~~
 
@@ -1080,39 +786,12 @@ South Africa
 Spain
 ~~~~~
 
-.. autoclass:: kingfisher_scrapy.spiders.spain_digiwhist.SpainDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl spain_digiwhist
-
 .. autoclass:: kingfisher_scrapy.spiders.spain_zaragoza.SpainZaragoza
    :no-members:
 
 .. code-block:: bash
 
    scrapy crawl spain_zaragoza
-
-Sweden
-~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.sweden_digiwhist.SwedenDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl sweden_digiwhist
-
-Switzerland
-~~~~~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.switzerland_digiwhist.SwitzerlandDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl switzerland_digiwhist
 
 Taiwan
 ~~~~~~
@@ -1201,13 +880,6 @@ United Kingdom
 .. code-block:: bash
 
    scrapy crawl united_kingdom_contracts_finder_releases
-
-.. autoclass:: kingfisher_scrapy.spiders.united_kingdom_digiwhist.UnitedKingdomDigiwhist
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl united_kingdom_digiwhist
 
 .. autoclass:: kingfisher_scrapy.spiders.united_kingdom_fts.UnitedKingdomFTS
    :no-members:

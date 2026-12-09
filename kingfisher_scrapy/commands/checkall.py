@@ -197,11 +197,6 @@ class Checker:
         if self.cls.name != basename:
             self.log("error", "spider name %s and file name %s do not match", self.cls.name, basename)
 
-        if class_name.endswith("Digiwhist"):
-            if docstring:
-                self.log("error", "unexpected docstring")
-            return
-
         if not docstring:
             self.log("error", "missing docstring")
             return

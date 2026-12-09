@@ -8,6 +8,15 @@ Lapsed publications
 
 Spiders for publications that were available but stopped publishing, since January 2022:
 
+-  2026-12-09: `*_digiwhist <https://github.com/open-contracting/kingfisher-collect/issues/1309>`__ (36 spiders), because opentender.eu no longer offers OCDS downloads.
+
+   .. https://opentender.eu/data/downloads/data-{}-ocds-json.zip
+
+-  2026-12-09: `honduras_iaip <https://github.com/open-contracting/kingfisher-collect/issues/1281>`__
+
+   .. https://portalunico.iaip.gob.hn/datosabierto/
+   .. https://www.contratacionesabiertas.gob.hn/api/v1/iaip_datosabiertos/?format=json
+
 -  2026-03-10 `nigeria_lagos_state <https://github.com/open-contracting/kingfisher-collect/commit/626bfbf3>`__
 
    .. https://lagosppaocds.azurewebsites.net
