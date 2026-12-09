@@ -83,6 +83,10 @@ known-settings = [
     "CF_CLEARANCE",
     # downloadhandlers.py
     "CURL_IP_VERSION",
+    # Scrapy 2.19+, unknown to scrapy-lint 0.1.1
+    "DOWNLOADER_MIDDLEWARE_RESPONSE_EXCEPTIONS",
+    "FEED_MODE",
+    "REMOTE_CONTROL_ENABLED",
 ]
 
 [tool.scrapy-lint.per-file-ignores]

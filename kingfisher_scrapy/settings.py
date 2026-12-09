@@ -40,6 +40,9 @@ COOKIES_ENABLED = False
 # Disable Telnet Console (enabled by default)
 TELNETCONSOLE_ENABLED = False
 
+# https://docs.scrapy.org/en/latest/topics/extensions.html#std-setting-REMOTE_CONTROL_ENABLED
+REMOTE_CONTROL_ENABLED = False  # default True
+
 # Override the default request headers:
 # DEFAULT_REQUEST_HEADERS = {
 #    'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8',
@@ -119,7 +122,9 @@ ITEM_PIPELINES = {
 # HTTPCACHE_STORAGE = 'scrapy.extensions.httpcache.FilesystemCacheStorage'
 
 # Set settings whose default value is deprecated to a future-proof value
+DOWNLOADER_MIDDLEWARE_RESPONSE_EXCEPTIONS = True
 FEED_EXPORT_ENCODING = "utf-8"
+FEED_MODE = "create"
 
 
 # Project-specific Scrapy configuration
