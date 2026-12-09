@@ -683,7 +683,7 @@ def test_http_error_middleware_max_attempts_reached(caplog):
 
     assert result is None
     assert [record.message for record in caplog.records] == [
-        "status=500 message='Gave up retrying (failed 3 times)' request=<GET http://example.com> file_name=test.json",
+        "status=500 message='Gave up retrying (failed 3 times)' request=<GET http://example.com/> file_name=test.json",
     ]
     assert all(record.levelno == logging.ERROR for record in caplog.records)
 
@@ -703,7 +703,7 @@ def test_http_error_middleware_error(status, caplog):
 
     assert result is None
     assert [record.message for record in caplog.records] == [
-        f"status={status} message='' request=<GET http://example.com> file_name=test.json"
+        f"status={status} message='' request=<GET http://example.com/> file_name=test.json"
     ]
     assert all(record.levelno == logging.ERROR for record in caplog.records)
 
@@ -721,7 +721,7 @@ def test_http_error_middleware_is_http_error_expected(caplog):
 
     assert result is None
     assert [record.message for record in caplog.records] == [
-        "status=404 message='' request=<GET http://example.com> file_name=test.json"
+        "status=404 message='' request=<GET http://example.com/> file_name=test.json"
     ]
     assert all(record.levelno == logging.WARNING for record in caplog.records)
 

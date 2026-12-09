@@ -2,6 +2,26 @@
 #    uv pip compile docs/requirements.in -o docs/requirements.txt --universal --python-version 3.12
 accessible-pygments==0.0.5
     # via furo
+aiodns==4.0.4
+    # via
+    #   -r docs/../requirements_base.txt
+    #   scrapy
+aioftp==0.28.3
+    # via
+    #   -r docs/../requirements_base.txt
+    #   scrapy
+aiohappyeyeballs==2.7.1
+    # via
+    #   -r docs/../requirements_base.txt
+    #   aiohttp
+aiohttp==3.14.5
+    # via
+    #   -r docs/../requirements_base.txt
+    #   scrapy
+aiosignal==1.4.0
+    # via
+    #   -r docs/../requirements_base.txt
+    #   aiohttp
 alabaster==1.0.0
     # via sphinx
 annotated-types==0.7.0
@@ -11,6 +31,7 @@ annotated-types==0.7.0
 attrs==26.1.0
     # via
     #   -r docs/../requirements_base.txt
+    #   aiohttp
     #   cattrs
     #   jsonschema
     #   referencing
@@ -37,11 +58,7 @@ bitsets==0.9.1
     # via
     #   -r docs/../requirements_base.txt
     #   concepts
-brotli==1.2.1 ; implementation_name != 'pypy'
-    # via
-    #   -r docs/../requirements_base.txt
-    #   scrapy
-brotlicffi==1.2.1.0 ; implementation_name == 'pypy'
+brotli==1.2.1
     # via
     #   -r docs/../requirements_base.txt
     #   scrapy
@@ -63,10 +80,10 @@ certifi==2026.10.19
 cffi==2.0.0
     # via
     #   -r docs/../requirements_base.txt
-    #   brotlicffi
     #   cryptography
     #   curl-cffi
     #   persistent
+    #   pycares
 charset-normalizer==3.4.7
     # via
     #   -r docs/../requirements_base.txt
@@ -115,6 +132,20 @@ flattentool==0.28.0
     # via -r docs/../requirements_base.txt
 form2request==0.2.0
     # via -r docs/../requirements_base.txt
+formerly==0.1.0
+    # via
+    #   -r docs/../requirements_base.txt
+    #   scrapy
+frostwork==0.2.2
+    # via
+    #   -r docs/../requirements_base.txt
+    #   scrapy
+    #   w3lib
+frozenlist==1.8.0
+    # via
+    #   -r docs/../requirements_base.txt
+    #   aiohttp
+    #   aiosignal
 furo==2025.12.19
     # via -r docs/requirements.in
 graphviz==0.21
@@ -132,6 +163,7 @@ idna==3.18
     #   requests
     #   tldextract
     #   url-normalize
+    #   yarl
 ijson==3.5.0
     # via
     #   -r docs/../requirements_base.txt
@@ -199,6 +231,11 @@ mdurl==0.1.2
     # via
     #   -r docs/../requirements_base.txt
     #   markdown-it-py
+multidict==7.2.1
+    # via
+    #   -r docs/../requirements_base.txt
+    #   aiohttp
+    #   yarl
 ocdsextensionregistry==0.7.0
     # via
     #   -r docs/../requirements_base.txt
@@ -252,12 +289,22 @@ platformdirs==4.10.0
     # via
     #   -r docs/../requirements_base.txt
     #   requests-cache
+    #   scrapy
+propcache==0.5.4
+    # via
+    #   -r docs/../requirements_base.txt
+    #   aiohttp
+    #   yarl
 protego==0.6.2
     # via
     #   -r docs/../requirements_base.txt
     #   scrapy
 psycopg==3.3.4
     # via -r docs/../requirements_base.txt
+pycares==5.2.1
+    # via
+    #   -r docs/../requirements_base.txt
+    #   aiodns
 pycparser==3.0 ; implementation_name != 'PyPy'
     # via
     #   -r docs/../requirements_base.txt
@@ -268,7 +315,7 @@ pydantic-core==2.46.4
     # via
     #   -r docs/../requirements_base.txt
     #   pydantic
-pydispatcher==2.0.7 ; platform_python_implementation == 'CPython'
+pydispatcher==2.0.7
     # via
     #   -r docs/../requirements_base.txt
     #   scrapy
@@ -280,10 +327,6 @@ pygments==2.20.0
     #   rich
     #   sphinx
 pyopenssl==26.4.0
-    # via
-    #   -r docs/../requirements_base.txt
-    #   scrapy
-pypydispatcher==2.1.2 ; platform_python_implementation == 'PyPy'
     # via
     #   -r docs/../requirements_base.txt
     #   scrapy
@@ -339,7 +382,7 @@ schema==0.7.8
     # via
     #   -r docs/../requirements_base.txt
     #   flattentool
-scrapy==2.18.0
+scrapy==2.20.0
     # via
     #   -r docs/../requirements_base.txt
     #   scrapyd
@@ -403,13 +446,17 @@ twisted==26.10.0rc1
 typing-extensions==4.15.0
     # via
     #   -r docs/../requirements_base.txt
+    #   aiohttp
+    #   aiosignal
     #   beautifulsoup4
     #   cattrs
+    #   frostwork
     #   psycopg
     #   pydantic
     #   pydantic-core
     #   pyopenssl
     #   referencing
+    #   scrapy
     #   twisted
     #   typing-inspection
 typing-inspection==0.4.2
@@ -434,7 +481,7 @@ urllib3==2.8.0
     #   requests
     #   requests-cache
     #   sentry-sdk
-w3lib==2.4.1
+w3lib==2.6.0
     # via
     #   -r docs/../requirements_base.txt
     #   form2request
@@ -447,6 +494,10 @@ xmltodict==1.0.4
     #   flattentool
 yapw==0.3.0
     # via -r docs/../requirements_base.txt
+yarl==1.25.1
+    # via
+    #   -r docs/../requirements_base.txt
+    #   aiohttp
 zc-lockfile==4.0
     # via
     #   -r docs/../requirements_base.txt

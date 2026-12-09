@@ -19,7 +19,7 @@ TEST_CASES = [
         },
         '{"results": 10}',
         "http://example.com",
-        r"http://example\.com\?page=(\d+)",
+        r"http://example\.com/\?page=(\d+)",
         [str(x) for x in range(2, 11)],
     ),
     (
@@ -30,7 +30,7 @@ TEST_CASES = [
         },
         '{"results": 10}',
         "http://example.com?pageSize=10",
-        r"http://example\.com\?pageSize=10&page=(\d+)",
+        r"http://example\.com/\?pageSize=10&page=(\d+)",
         [str(x) for x in range(2, 11)],
     ),
     # mexico_administracion_publica_federal
@@ -44,7 +44,7 @@ TEST_CASES = [
         },
         '{"total": 50, "limit": 10}',
         "http://example.com",
-        r"http://example\.com\?page=(\d+)",
+        r"http://example\.com/\?page=(\d+)",
         [str(x) for x in range(2, 6)],
     ),
     # canada_montreal
@@ -57,7 +57,7 @@ TEST_CASES = [
         },
         '{"total": 50}',
         "http://example.com",
-        r"http://example\.com\?limit=10&offset=(\d+)",
+        r"http://example\.com/\?limit=10&offset=(\d+)",
         [str(x) for x in range(10, 50, 10)],
     ),
     # canada_montreal, but with a JSON Pointer for limit
@@ -70,7 +70,7 @@ TEST_CASES = [
         },
         '{"total": 50, "limit": 10}',
         "http://example.com",
-        r"http://example\.com\?limit=10&offset=(\d+)",
+        r"http://example\.com/\?limit=10&offset=(\d+)",
         [str(x) for x in range(10, 50, 10)],
     ),
     # kenya_makueni

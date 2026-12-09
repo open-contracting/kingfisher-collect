@@ -1,11 +1,11 @@
 import orjson
 from scrapy.http import TextResponse
-from scrapy.http.response.text import _NONE
+from scrapy.http.response.text import _UNSET
 
 
 class JSONResponse(TextResponse):
-    # https://github.com/scrapy/scrapy/blob/47e25fbbb5ac3012c3cc6e88bd9ff79f3a61c2a5/scrapy/http/response/text.py#L86-L90
+    # https://github.com/scrapy/scrapy/blob/2.20.0/scrapy/http/response/text.py#L140-L156
     def json(self):
-        if self._cached_decoded_json is _NONE:
+        if self._cached_decoded_json is _UNSET:
             self._cached_decoded_json = orjson.loads(self.body)
         return self._cached_decoded_json
