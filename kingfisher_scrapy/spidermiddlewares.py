@@ -340,7 +340,7 @@ class HttpErrorMiddleware(BaseSpiderMiddleware):
             wait_time = self.spider.get_retry_wait_time(response)
             request = response.request.copy()
             request.meta["retries"] = attempts
-            request.meta["wait_time"] = wait_time
+            request.meta["delay"] = wait_time
             request.dont_filter = True
             logger.debug(
                 "Retrying %(request)s in %(wait_time)ds (failed %(failures)d times): HTTP %(status)d",

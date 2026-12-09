@@ -1,5 +1,4 @@
 # https://docs.scrapy.org/en/latest/topics/spider-middleware.html
-import asyncio
 import datetime as dt
 import logging
 import socket
@@ -96,19 +95,6 @@ class ParaguayAuthMiddleware(BaseDownloaderMiddleware):
                 return False
             logger.info("Access token age: %ss", age)
         return True
-
-
-class DelayedRequestMiddleware:
-    """
-    Downloader middleware that allows for delaying a request by a set 'wait_time' number of seconds.
-
-    A delayed request is useful when an API fails and works again after waiting a few minutes.
-    """
-
-    async def process_request(self, request):
-        delay = request.meta.get("wait_time", None)
-        if delay:
-            await asyncio.sleep(delay)
 
 
 class CloudflareMiddleware(BaseDownloaderMiddleware):

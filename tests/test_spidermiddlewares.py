@@ -647,7 +647,7 @@ def test_http_error_middleware_too_many_requests(attempts):
 
     assert isinstance(actual, scrapy.Request)
     assert actual.meta["retries"] == attempts + 1
-    assert actual.meta["wait_time"] == 5
+    assert actual.meta["delay"] == 5
     assert actual.dont_filter is True
 
 
@@ -665,7 +665,7 @@ def test_http_error_middleware_retry_http_codes(attempts):
 
     assert isinstance(actual, scrapy.Request)
     assert actual.meta["retries"] == attempts + 1
-    assert actual.meta["wait_time"] == 30
+    assert actual.meta["delay"] == 30
     assert actual.dont_filter is True
 
 

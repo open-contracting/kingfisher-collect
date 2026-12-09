@@ -63,7 +63,7 @@ class UgandaReleases(SimpleSpider):
                 formatter=None,
                 meta={
                     "file_name": response.request.meta["file_name"],
-                    "wait_time": 30,
+                    "delay": 30,
                 },
                 callback=self.parse_status,
             )
@@ -83,6 +83,7 @@ class UgandaReleases(SimpleSpider):
                     return
                 request = response.request.copy()
                 request.meta["polls"] = polls
+                request.meta["delay"] = 30
                 request.dont_filter = True
                 yield request
             case _:

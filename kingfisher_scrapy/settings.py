@@ -73,7 +73,6 @@ SPIDER_MIDDLEWARES = {
 DOWNLOADER_MIDDLEWARES = {
     OffsiteMiddleware: None,
     downloadermiddlewares.OrjsonMiddleware: 100,
-    downloadermiddlewares.DelayedRequestMiddleware: 543,
     # Active only for spiders that set `cloudflare_protected = True`, after RetryMiddleware (550).
     downloadermiddlewares.CloudflareMiddleware: 560,
 }
