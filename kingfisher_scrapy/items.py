@@ -9,7 +9,6 @@ from pydantic import ConfigDict, Field, field_serializer, field_validator
 
 Data = (
     # "in read binary mode, it returns an io.BufferedReader" https://docs.python.org/3/library/functions.html#open
-    # https://docs.python.org/3/library/tarfile.html#tarfile.TarFile.extractfile
     io.BufferedReader
     # https://rarfile.readthedocs.io/api.html#rarfile.RarFile.open (CompressedFileSpider)
     | rarfile.RarExtFile
