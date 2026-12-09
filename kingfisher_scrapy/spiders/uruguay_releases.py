@@ -1,5 +1,5 @@
 from kingfisher_scrapy.spiders.uruguay_base import UruguayBase
-from kingfisher_scrapy.util import BROWSER_USER_AGENT, components
+from kingfisher_scrapy.util import components
 
 
 class UruguayReleases(UruguayBase):
@@ -16,9 +16,6 @@ class UruguayReleases(UruguayBase):
     """
 
     name = "uruguay_releases"
-    custom_settings = {
-        "USER_AGENT": BROWSER_USER_AGENT,
-    }
 
     # SimpleSpider
     data_type = "release_package"
