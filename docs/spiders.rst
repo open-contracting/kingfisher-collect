@@ -126,16 +126,6 @@ Available data sources by country
 
 .. Do not edit past this line. Instead, run: `scrapy updatedocs`
 
-Albania
-~~~~~~~
-
-.. autoclass:: kingfisher_scrapy.spiders.albania_public_procurement_commission.AlbaniaPublicProcurementCommission
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl albania_public_procurement_commission
-
 Argentina
 ~~~~~~~~~
 
@@ -965,13 +955,6 @@ Paraguay
 Peru
 ~~~~
 
-.. autoclass:: kingfisher_scrapy.spiders.peru_compras_api.PeruComprasAPI
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl peru_compras_api
-
 .. autoclass:: kingfisher_scrapy.spiders.peru_compras_bulk.PeruComprasBulk
    :no-members:
 
@@ -1239,13 +1222,6 @@ United Kingdom
 .. code-block:: bash
 
    scrapy crawl united_kingdom_scotland
-
-.. autoclass:: kingfisher_scrapy.spiders.united_kingdom_wales.UnitedKingdomWales
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl united_kingdom_wales
 
 United States
 ~~~~~~~~~~~~~

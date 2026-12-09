@@ -107,6 +107,7 @@ Broken publications
 
 Spiders for publications that became broken, since April 2024:
 
+-  2026-12-09: `albania_public_procurement_commission <https://github.com/open-contracting/kingfisher-collect/issues/1302>`__ (returns no releases), `peru_compras_api <https://github.com/open-contracting/kingfisher-collect/issues/1227>`__ (returns HTTP 500 for most requests; peru_compras_bulk remains), `united_kingdom_wales <https://github.com/open-contracting/kingfisher-collect/issues/1261>`__ (returns HTTP 500)
 -  `2026-07-23 <https://github.com/open-contracting/kingfisher-collect/pull/1307>`__: nigeria_plateau_state (could not resolve host), albania_public_procurement_commission_historical (returns HTTP 500), slovenia (timeout), nigeria_ebonyi_state (404)
 -  `2026-03-06 <https://github.com/open-contracting/kingfisher-collect/pull/1244>`__: bolivia_agetic (returns HTTP 403), india_assam (403), nepal (timeout), nigeria_cross_river_state_* (500), nigeria_oyo_state (500)
 -  2025-22-14: `argentina_buenos_aires <https://github.com/open-contracting/kingfisher-collect/pull/1201>`__ (returns incomplete JSON)
