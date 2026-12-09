@@ -26,7 +26,6 @@ class IndonesiaOpentender(CompressedFileSpider, PeriodicSpider):
     custom_settings = {
         "CONCURRENT_REQUESTS": 1,
         "DOWNLOAD_DELAY": 1,
-        "DOWNLOAD_FAIL_ON_DATALOSS": False,
         "DOWNLOAD_TIMEOUT": MAX_DOWNLOAD_TIMEOUT,
     }
 

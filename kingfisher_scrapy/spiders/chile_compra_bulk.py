@@ -24,7 +24,6 @@ class ChileCompraBulk(CompressedFileSpider, PeriodicSpider):
 
     name = "chile_compra_bulk"
     custom_settings = {
-        "DOWNLOAD_FAIL_ON_DATALOSS": False,
         "DOWNLOAD_TIMEOUT": MAX_DOWNLOAD_TIMEOUT,
     }
 
