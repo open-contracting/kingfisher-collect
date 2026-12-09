@@ -104,8 +104,7 @@ class CheckAll(ScrapyCommand):
             if not args or os.path.relpath(module.__file__) in args:
                 source_id = module.__name__.rsplit(".", 1)[-1]
                 for cls in iter_spider_classes(module):
-                    if cls.name:  # skip base classes
-                        source_ids_available.add(source_id)
+                    source_ids_available.add(source_id)
                     checker = Checker(module, cls, publications.get(source_id, {}), level)
                     checker.check()
                     has_output |= checker.has_output
@@ -198,7 +197,7 @@ class Checker:
         if self.cls.name != basename:
             self.log("error", "spider name %s and file name %s do not match", self.cls.name, basename)
 
-        if class_name.endswith(("Base", "Digiwhist")):
+        if class_name.endswith("Digiwhist"):
             if docstring:
                 self.log("error", "unexpected docstring")
             return
