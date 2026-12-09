@@ -22,6 +22,10 @@ repos:
         name: pip-compile requirements_dev.in
         args: [requirements_dev.in, -o, requirements_dev.txt, --universal, --python-version, "3.12"]
         files: ^requirements(_base|_dev)?\.(in|txt)$
+      - id: pip-compile
+        name: pip-compile docs/requirements.in
+        args: [docs/requirements.in, -o, docs/requirements.txt, --universal, --python-version, "3.12"]
+        files: ^(requirements_base\.txt|docs/requirements\.(in|txt))$
   - repo: https://github.com/scrapy/scrapy-lint
     rev: v0.1.1
     hooks:
