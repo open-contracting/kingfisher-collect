@@ -59,22 +59,28 @@ class CheckAll(ScrapyCommand):
         publications = {publication["source_id"]: publication for publication in publications}
         source_ids_used = set(publications)
 
-        glob_issues = []
-        with_issues = set()
-        for issue in issues:
-            for spider in spider_re.findall(issue["title"]):
-                if "*" in spider:
-                    glob_issues.append(spider)
-                else:
-                    with_issues.add(spider)
+        modules = list(walk_modules_iter("kingfisher_scrapy.spiders"))
+
+        # Issues about a base class also apply to its subclasses.
+        ancestors = {}
+        for module in modules:
+            for cls in iter_spider_classes(module):
+                ancestors[module.__name__.rsplit(".", 1)[-1]] = {
+                    klass.__module__.rsplit(".", 1)[-1]
+                    for klass in cls.__mro__
+                    if klass.__module__.startswith("kingfisher_scrapy.spiders.")
+                }
+
+        patterns = {spider for issue in issues for spider in spider_re.findall(issue["title"])}
+        with_issues = {
+            source_id
+            for source_id in ancestors.keys() | publications.keys()
+            if any(fnmatch(name, pattern) for name in ancestors.get(source_id, {source_id}) for pattern in patterns)
+        }
 
         # Perform issue checks before copying publications for "Caveats" check.
         for source_id in with_issues:
             publication = publications.get(source_id)
-            if _freezable(publication):
-                logger.error("publication has issues but is not frozen: %s", source_id)
-        for pattern in glob_issues:
-            publication = next((v for source_id, v in publications.items() if fnmatch(source_id, pattern)), None)
             if _freezable(publication):
                 logger.error("publication has issues but is not frozen: %s", source_id)
 
@@ -83,7 +89,6 @@ class CheckAll(ScrapyCommand):
                 not args  # this check is inappropriate within the pre-commit hook
                 and publication["frozen"]
                 and source_id not in with_issues
-                and not any(fnmatch(source_id, pattern) for pattern in glob_issues)
             ):
                 logger.error("publication has no issues but is frozen: %s", source_id)
 
@@ -95,7 +100,7 @@ class CheckAll(ScrapyCommand):
 
         has_output = False
         source_ids_available = set()
-        for module in walk_modules_iter("kingfisher_scrapy.spiders"):
+        for module in modules:
             if not args or os.path.relpath(module.__file__) in args:
                 source_id = module.__name__.rsplit(".", 1)[-1]
                 for cls in iter_spider_classes(module):
