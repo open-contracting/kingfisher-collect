@@ -539,13 +539,6 @@ Mexico
 
    scrapy crawl mexico_jalisco_sesaj
 
-.. autoclass:: kingfisher_scrapy.spiders.mexico_mexico_city_infocdmx.MexicoMexicoCityINFOCDMX
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl mexico_mexico_city_infocdmx
-
 .. autoclass:: kingfisher_scrapy.spiders.mexico_mexico_state_sesaemm_plataforma_digital_nacional.MexicoMexicoStateSESAEMMPlataformaDigitalNacional
    :no-members:
 
