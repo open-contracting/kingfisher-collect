@@ -1,13 +1,15 @@
-from kingfisher_scrapy.base_spiders import CKANSpider, CompressedFileSpider
+from kingfisher_scrapy.base_spiders import CompressedFileSpider
 from kingfisher_scrapy.util import components
 
 
-class CostaRicaPoderJudicialReleases(CKANSpider, CompressedFileSpider):
+class CostaRicaPoderJudicialReleases(CompressedFileSpider):
     """
     Domain
       Poder Judicial de Costa Rica
+    Caveats
+      The ZIP file was last updated in January 2024. For current data, use costa_rica_poder_judicial_records.
     Bulk download documentation
-      https://ckanpj.azurewebsites.net/dataset/estandar-de-datos-de-contrataciones-abiertas-ocds
+      https://datosabiertospj.poder-judicial.go.cr/dataset/estandar-de-datos-de-contrataciones-abiertas-ocds
     """
 
     name = "costa_rica_poder_judicial_releases"
@@ -22,9 +24,8 @@ class CostaRicaPoderJudicialReleases(CKANSpider, CompressedFileSpider):
     # The ZIP file contains release packages and record packages. The filenames of release packages contain "-".
     file_name_must_contain = "-"
 
-    # CKANSpider
-    ckan_api_url = "https://ckanpj.azurewebsites.net"
-    ckan_package_id = "estandar-de-datos-de-contrataciones-abiertas-ocds"
-    ckan_resource_format = "ZIP"
-    # https://pjcrdatosabiertos.blob.core.windows.net/datosabiertos/OpenContracting/ocds-fnha3a-FULL.zip
-    formatter = staticmethod(components(-1))
+    async def start(self):
+        yield self.build_request(
+            "https://pjcrdatosabiertos.blob.core.windows.net/datosabiertos/OpenContracting/ocds-fnha3a-FULL.zip",
+            formatter=components(-1),
+        )
