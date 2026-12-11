@@ -1,40 +1,28 @@
-import datetime as dt
-
-from kingfisher_scrapy.base_spiders import CKANSpider, SimpleSpider
-from kingfisher_scrapy.util import components
+from kingfisher_scrapy.spiders.costa_rica_poder_judicial_base import CostaRicaPoderJudicialBase
 
 
-class CostaRicaPoderJudicialRecords(CKANSpider, SimpleSpider):
+class CostaRicaPoderJudicialRecords(CostaRicaPoderJudicialBase):
     """
     Domain
       Poder Judicial de Costa Rica
+    Caveats
+      The records don't conform to OCDS: each record's ``releases`` is a single linked release (not an array), whose
+      ``tag`` is a string (not an array).
+      The bulk download documentation is inaccessible from some countries, though the data is accessible.
+      It is known to work from: the United States of America.
     Spider arguments
       from_date
-        Download only data from this year onward (YYYY format).
-        If ``until_date`` is provided, defaults to '2018'.
+        Download only data from this year onward (YYYY format). Defaults to '2016'.
       until_date
-        Download only data until this year (YYYY format).
-        If ``from_date`` is provided, defaults to the current year.
+        Download only data until this year (YYYY format). Defaults to the current year.
     Bulk download documentation
-      https://ckanpj.azurewebsites.net/dataset/estandar-de-datos-de-contrataciones-abiertas-ocds
+      https://datosabiertospj.poder-judicial.go.cr/dataset/estandar-de-datos-de-contrataciones-abiertas-ocds
     """
 
     name = "costa_rica_poder_judicial_records"
 
     # BaseSpider
-    date_format = "year"
-    default_from_date = "2018"
     skip_pluck = "Already covered (see code for details)"  # costa_rica_poder_judicial_releases
 
     # SimpleSpider
     data_type = "record_package"
-
-    # CKANSpider
-    ckan_api_url = "https://ckanpj.azurewebsites.net"
-    ckan_package_id = "estandar-de-datos-de-contrataciones-abiertas-ocds"
-    # e.g. https://ckanpj.azurewebsites.net/datosabiertos/OpenContracting/2018.json
-    formatter = staticmethod(components(-1))
-
-    # CKANSpider
-    def get_resource_date(self, resource):
-        return dt.datetime(int(self.formatter(resource["url"])), 1, 1, tzinfo=dt.UTC)
