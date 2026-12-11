@@ -2,6 +2,7 @@ import logging
 import os.path
 import re
 import sys
+from collections import defaultdict
 from fnmatch import fnmatch
 from textwrap import dedent
 
@@ -27,6 +28,7 @@ word_boundary_re = re.compile(
 )
 
 spider_re = re.compile(r"\b([a-z]+(?:(?:_[a-z*]+)+|(?=:)))")
+month_re = re.compile(r"\((\d{4}-\d{2})\)$")
 year_re = re.compile(r"20\d\d\.\Z")
 
 
@@ -71,18 +73,29 @@ class CheckAll(ScrapyCommand):
                     if klass.__module__.startswith("kingfisher_scrapy.spiders.")
                 }
 
-        patterns = {spider for issue in issues for spider in spider_re.findall(issue["title"])}
-        with_issues = {
-            source_id
-            for source_id in ancestors.keys() | publications.keys()
-            if any(fnmatch(name, pattern) for name in ancestors.get(source_id, {source_id}) for pattern in patterns)
-        }
+        with_issues = defaultdict(list)
+        for issue in issues:
+            patterns = spider_re.findall(issue["title"])
+            for source_id in ancestors.keys() | publications.keys():
+                names = ancestors.get(source_id, {source_id})
+                if any(fnmatch(name, pattern) for name in names for pattern in patterns):
+                    with_issues[source_id].append(issue)
 
         # Perform issue checks before copying publications for "Caveats" check.
-        for source_id in with_issues:
+        for source_id, source_issues in with_issues.items():
             publication = publications.get(source_id)
             if _freezable(publication):
                 logger.error("publication has issues but is not frozen: %s", source_id)
+            if publication and (retrieved := publication["last_retrieved"]):
+                for issue in source_issues:
+                    if (match := month_re.search(issue["title"])) and retrieved[:7] > match[1]:
+                        logger.error(
+                            "publication succeeded on %s, after issue #%d (%s): %s",
+                            retrieved,
+                            issue["number"],
+                            match[1],
+                            source_id,
+                        )
 
         for source_id, publication in list(publications.items()):
             if (
