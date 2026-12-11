@@ -54,9 +54,3 @@ autodoc_typehints = "description"
 intersphinx_mapping = {
     "scrapy": ("https://docs.scrapy.org/en/latest/", None),
 }
-
-
-def setup(app):
-    # Scrapy's docstrings, inherited by our spiders, use these roles. Intersphinx resolves them to Scrapy's docs.
-    app.add_crossref_type("setting", "setting")
-    app.add_crossref_type("signal", "signal")

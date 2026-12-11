@@ -33,6 +33,7 @@ class BigFileSpider(SimpleSpider):
 
     @classmethod
     def from_crawler(cls, crawler, *args, **kwargs):
+        """Check that ``data_type`` is a package type."""
         spider = super().from_crawler(crawler, *args, **kwargs)
 
         if spider.data_type not in {"release_package", "record_package"}:

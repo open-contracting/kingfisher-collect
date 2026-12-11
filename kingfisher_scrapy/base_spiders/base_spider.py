@@ -196,6 +196,7 @@ class BaseSpider(scrapy.Spider):
     # Scrapy calls this method to merge the spider's custom_settings into the project's settings.
     @classmethod
     def update_settings(cls, settings):
+        """If the spider is Cloudflare-protected, use the curl_cffi download handler and ``CF_USER_AGENT``."""
         if cls.custom_settings is None:
             cls.custom_settings = {}
         if cls.cloudflare_protected:
@@ -210,6 +211,7 @@ class BaseSpider(scrapy.Spider):
 
     @classmethod
     def from_crawler(cls, crawler, *args, **kwargs):
+        """Validate and parse the spider arguments."""
         spider = super().from_crawler(crawler, *args, **kwargs)
         settings = crawler.settings
 
