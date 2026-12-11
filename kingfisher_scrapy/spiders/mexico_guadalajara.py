@@ -7,8 +7,6 @@ class MexicoGuadalajara(PeriodicSpider, MexicoINAIBase):
     """
     Domain
       Municipio de Guadalajara
-    Caveats
-      This dataset was last updated by the publisher in 2025.
     Spider arguments
       from_date
         Download only data from this year onward (YYYY format). Defaults to '2022'.
@@ -29,3 +27,8 @@ class MexicoGuadalajara(PeriodicSpider, MexicoINAIBase):
     # PeriodicSpider
     formatter = staticmethod(components(-1))
     pattern = "https://contratacionesabiertas.guadalajara.gob.mx:3000/edca/contractingprocess/{0}"
+
+    # BaseSpider
+    def is_http_error_expected(self, response):
+        # The API returns HTTP 404 for a year without data.
+        return response.status == 404 and "No se encontrarón resultados" in response.text
