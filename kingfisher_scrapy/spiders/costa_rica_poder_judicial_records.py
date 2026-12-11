@@ -6,6 +6,9 @@ class CostaRicaPoderJudicialRecords(PeriodicSpider):
     """
     Domain
       Poder Judicial de Costa Rica
+    Caveats
+      The bulk download documentation is inaccessible from some countries, though the data is accessible.
+      It is known to work from: the United States of America.
     Spider arguments
       from_date
         Download only data from this year onward (YYYY format). Defaults to '2016'.

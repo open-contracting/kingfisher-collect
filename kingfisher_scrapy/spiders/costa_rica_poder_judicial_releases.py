@@ -7,7 +7,10 @@ class CostaRicaPoderJudicialReleases(CompressedFileSpider):
     Domain
       Poder Judicial de Costa Rica
     Caveats
-      The ZIP file was last updated in January 2024. For current data, use costa_rica_poder_judicial_records.
+      This dataset was last updated by the publisher in January 2024. For current data, use
+      costa_rica_poder_judicial_records.
+      The bulk download documentation is inaccessible from some countries, though the data is accessible.
+      It is known to work from: the United States of America.
     Bulk download documentation
       https://datosabiertospj.poder-judicial.go.cr/dataset/estandar-de-datos-de-contrataciones-abiertas-ocds
     """
