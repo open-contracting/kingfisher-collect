@@ -10,7 +10,8 @@ class CostaRicaPoderJudicialBase(PeriodicSpider):
     default_from_date = "2016"
 
     # PeriodicSpider
-    # The bulk download documentation's links for 2021 onward return HTTP 404, but Azure has all years.
+    # The bulk download documentation links to Azure for 2016-2020, and to its own domain for 2021 onward, which
+    # returns HTTP 404. The files from 2021 onward are also on Azure, though undocumented.
     pattern = "https://pjcrdatosabiertos.blob.core.windows.net/datosabiertos/OpenContracting/{}.json"
     formatter = staticmethod(components(-1))
 
