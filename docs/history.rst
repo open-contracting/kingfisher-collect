@@ -8,7 +8,7 @@ Lapsed publications
 
 Spiders for publications that were available but stopped publishing, since January 2022:
 
--  2026-12-09: `*_digiwhist <https://github.com/open-contracting/kingfisher-collect/issues/1309>`__ (36 spiders, as opentender.eu no longer offers OCDS), `honduras_iaip <https://github.com/open-contracting/kingfisher-collect/issues/1281>`__
+-  2026-12-11: `*_digiwhist, honduras_iaip <https://github.com/open-contracting/kingfisher-collect/pull/1341>`__ (opentender.eu no longer offers OCDS)
 
    .. https://opentender.eu/data/downloads/data-{}-ocds-json.zip
    .. https://portalunico.iaip.gob.hn/datosabierto/
@@ -113,7 +113,7 @@ Broken publications
 
 Spiders for publications that became broken, since April 2024:
 
--  2026-12-09: `albania_public_procurement_commission <https://github.com/open-contracting/kingfisher-collect/issues/1302>`__ (returns no releases), `mexico_mexico_city_infocdmx <https://github.com/open-contracting/kingfisher-collect/issues/1099>`__ (timeout), `peru_compras_api <https://github.com/open-contracting/kingfisher-collect/issues/1227>`__ (returns HTTP 500 for 97% of requests), `united_kingdom_wales <https://github.com/open-contracting/kingfisher-collect/issues/1261>`__ (500)
+-  `2026-12-11 <https://github.com/open-contracting/kingfisher-collect/pull/1341>`__: albania_public_procurement_commission (returns no releases), mexico_mexico_city_infocdmx (timeout), peru_compras_api (returns HTTP 500 for 97% of requests), united_kingdom_wales (500)
 -  `2026-07-23 <https://github.com/open-contracting/kingfisher-collect/pull/1307>`__: albania_public_procurement_commission_historical (returns HTTP 500), nigeria_ebonyi_state (404), nigeria_plateau_state (could not resolve host), slovenia (timeout)
 -  `2026-03-06 <https://github.com/open-contracting/kingfisher-collect/pull/1244>`__: bolivia_agetic (returns HTTP 403), india_assam (403), nepal (timeout), nigeria_cross_river_state_* (500), nigeria_oyo_state (500)
 -  2025-12-14: `argentina_buenos_aires <https://github.com/open-contracting/kingfisher-collect/pull/1201>`__ (returns incomplete JSON)
