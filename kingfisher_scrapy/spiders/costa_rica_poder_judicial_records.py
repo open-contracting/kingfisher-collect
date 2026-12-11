@@ -6,7 +6,8 @@ class CostaRicaPoderJudicialRecords(CostaRicaPoderJudicialBase):
     Domain
       Poder Judicial de Costa Rica
     Caveats
-      The records contain only linked releases. For the release data, use costa_rica_poder_judicial_releases.
+      The records don't conform to OCDS: each record's ``releases`` is a single linked release (not an array), whose
+      ``tag`` is a string (not an array).
       The bulk download documentation is inaccessible from some countries, though the data is accessible.
       It is known to work from: the United States of America.
     Spider arguments
