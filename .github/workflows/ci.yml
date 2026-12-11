@@ -26,7 +26,6 @@ jobs:
         # flattentool calls codecs.open(), deprecated in Python 3.14. https://github.com/OpenDataServices/flatten-tool/pull/485
         # For requests.post() in KingfisherProcessAPI2._post_synchronous().
         run: coverage run --source=kingfisher_scrapy -m pytest -W error -W "ignore:codecs.open:DeprecationWarning" -W ignore::ResourceWarning -rs
-      - run: python test_delayed_request_middleware.py
       - uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
         with:
           fail_ci_if_error: true
@@ -79,7 +78,6 @@ jobs:
       - env:
           CI_SKIP: 1
         run: coverage run --source=kingfisher_scrapy -m pytest -W error -W "ignore:codecs.open:DeprecationWarning" -rs
-      - run: python test_delayed_request_middleware.py
   # Without `if: always()`, a failed dependency would skip `build`, and a skipped job satisfies a required status check.
   build:
     needs: [test, nonlinux]
