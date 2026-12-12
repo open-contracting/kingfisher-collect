@@ -372,27 +372,6 @@ Honduras
 
    scrapy crawl honduras_oncae
 
-.. autoclass:: kingfisher_scrapy.spiders.honduras_portal_api_records.HondurasPortalAPIRecords
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl honduras_portal_api_records
-
-.. autoclass:: kingfisher_scrapy.spiders.honduras_portal_api_releases.HondurasPortalAPIReleases
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl honduras_portal_api_releases
-
-.. autoclass:: kingfisher_scrapy.spiders.honduras_portal_bulk.HondurasPortalBulk
-   :no-members:
-
-.. code-block:: bash
-
-   scrapy crawl honduras_portal_bulk
-
 .. autoclass:: kingfisher_scrapy.spiders.honduras_sefin_api.HondurasSEFINAPI
    :no-members:
 

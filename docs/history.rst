@@ -8,6 +8,12 @@ Lapsed publications
 
 Spiders for publications that were available but stopped publishing, since January 2022:
 
+-  2026-12-12: `honduras_portal_* <https://github.com/open-contracting/kingfisher-collect/pull/1344>`__ (contratacionesabiertas.gob.hn is unreachable)
+
+   .. http://www.contratacionesabiertas.gob.hn/api/v1/release/?format=json
+   .. http://www.contratacionesabiertas.gob.hn/api/v1/record/?format=json
+   .. http://www.contratacionesabiertas.gob.hn/api/v1/descargas/?format=json
+
 -  2026-12-11: `*_digiwhist <https://github.com/open-contracting/kingfisher-collect/pull/1341>`__ (opentender.eu no longer offers OCDS)
 
    .. https://opentender.eu/data/downloads/data-{}-ocds-json.zip
