@@ -202,8 +202,6 @@ Commit the spider
 
       scrapy checkall --loglevel=WARNING
 
-After reviewing the output, you can commit your changes to a branch and make a pull request.
-
 Write a feature
 ---------------
 
