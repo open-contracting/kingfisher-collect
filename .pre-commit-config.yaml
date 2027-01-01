@@ -3,12 +3,12 @@ ci:
   skip: [pip-compile]
 repos:
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.17.2
+    rev: f368fb366ff7f2f808dd324b83a6d32267799e19  # frozen: v0.17.2
     hooks:
       - id: ruff-check
       - id: ruff-format
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.12.23
+    rev: a1785f8e81fe9936d828bef574e6db07e8c8c374  # frozen: 0.12.23
     hooks:
       - id: pip-compile
         name: pip-compile requirements_base.in
@@ -27,7 +27,7 @@ repos:
         args: [docs/requirements.in, -o, docs/requirements.txt, --universal, --python-version, "3.12"]
         files: ^(requirements_base\.txt|docs/requirements\.(in|txt))$
   - repo: https://github.com/scrapy/scrapy-lint
-    rev: v0.1.1
+    rev: 4fb871522de27050a157c5da95c3aec4aba79c34  # frozen: v0.1.1
     hooks:
       - id: scrapy-lint
   - repo: local
