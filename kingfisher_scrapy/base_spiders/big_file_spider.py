@@ -10,6 +10,7 @@ class BigFileSpider(SimpleSpider):
     files without using an iterative parser and without having memory issues.
 
     #. Inherit from ``BigFileSpider``
+    #. Set a ``data_type`` class attribute to the data type of the responses
     #. Write a ``start()`` method to request the archive files
 
     .. code-block:: python
@@ -20,8 +21,11 @@ class BigFileSpider(SimpleSpider):
         class MySpider(BigFileSpider):
             name = 'my_spider'
 
+            # SimpleSpider
+            data_type = 'release_package'
+
             async def start(self):
-                yield self.build_request('https://example.com/api/package.json', formatter=components(-1)
+                yield self.build_request('https://example.com/api/package.json', formatter=components(-1))
 
     .. note::
 

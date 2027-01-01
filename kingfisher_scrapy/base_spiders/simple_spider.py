@@ -13,9 +13,8 @@ class SimpleSpider(BaseSpider):
 
     .. code-block:: python
 
-        import scrapy
-
         from kingfisher_scrapy.base_spiders import SimpleSpider
+        from kingfisher_scrapy.util import components
 
         class MySpider(SimpleSpider):
             name = 'my_spider'
@@ -24,7 +23,7 @@ class SimpleSpider(BaseSpider):
             data_type = 'release_package'
 
             async def start(self):
-                yield scrapy.Request('https://example.com/api/package.json', meta={'file_name': 'all.json'})
+                yield self.build_request('https://example.com/files/2024.json', formatter=components(-1))
     """
 
     def parse(self, response):

@@ -25,6 +25,7 @@ class LinksSpider(SimpleSpider):
         import scrapy
 
         from kingfisher_scrapy.base_spiders import LinksSpider
+        from kingfisher_scrapy.util import parameters
 
         class MySpider(LinksSpider):
             name = 'my_spider'
