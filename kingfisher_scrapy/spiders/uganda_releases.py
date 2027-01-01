@@ -57,14 +57,11 @@ class UgandaReleases(SimpleSpider):
 
     def parse_job(self, response):
         data = response.json()
+        meta = response.request.meta
         if data.get("success"):
-            yield self.build_request(
+            yield scrapy.Request(
                 data["status_url"],
-                formatter=None,
-                meta={
-                    "file_name": response.request.meta["file_name"],
-                    "delay": 30,
-                },
+                meta={"file_name": meta["file_name"], "delay": 30},
                 callback=self.parse_status,
             )
         else:
@@ -81,10 +78,11 @@ class UgandaReleases(SimpleSpider):
                 if polls > 20:
                     self.log_error_from_response(response, message=f"Gave up polling (polled {polls} times)")
                     return
-                request = response.request.copy()
-                request.meta["polls"] = polls
-                request.meta["delay"] = 30
-                request.dont_filter = True
-                yield request
+                yield scrapy.Request(
+                    response.request.url,
+                    meta={"file_name": meta["file_name"], "delay": 30, "polls": polls},
+                    callback=self.parse_status,
+                    dont_filter=True,
+                )
             case _:
                 self.log_error_from_response(response, message=data)
